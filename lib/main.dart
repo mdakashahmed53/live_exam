@@ -27,7 +27,9 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         elevatedButtonTheme: ElevatedButtonThemeData(
           style: ElevatedButton.styleFrom(
-            shape: RoundedRectangleBorder(),
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadiusGeometry.circular(15)
+            ),
             backgroundColor: Colors.grey,
             foregroundColor: Colors.white,
           ),
@@ -35,6 +37,8 @@ class MyApp extends StatelessWidget {
         inputDecorationTheme: InputDecorationThemeData(
           border: InputBorder.none
         ),
+        
+        
       ),
     );
   }
