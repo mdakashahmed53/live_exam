@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:live_exam/contact_list.dart';
+import 'package:live_exam/login_screen.dart';
 
 void main() {
   runApp(MyApp());
@@ -11,8 +11,17 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+
+      // routes: {
+      //
+      //   '/':(context)=>LogInScreen(),
+      //
+      // },
+      //
+      // initialRoute: '/',
       title: 'Live Test Exam',
-      home: Home(),
+      home: LogInScreen(),
+
       debugShowCheckedModeBanner: false,
 
       theme: ThemeData(
@@ -24,7 +33,7 @@ class MyApp extends StatelessWidget {
           ),
         ),
         inputDecorationTheme: InputDecorationThemeData(
-          border: OutlineInputBorder(),
+          border: InputBorder.none
         ),
       ),
     );
