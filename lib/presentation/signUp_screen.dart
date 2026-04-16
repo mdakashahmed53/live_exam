@@ -13,37 +13,34 @@ class _SingUpScreenState extends State<SingUpScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return SafeArea(
-      child: Container(
-        height: double.infinity,
-        width: double.infinity,
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topCenter,
-            end: Alignment.bottomCenter,
-            colors: [Colors.cyan, Colors.cyanAccent],
-          ),
-        ),
+    return Scaffold(
+      backgroundColor: Colors.transparent,
+      body: SafeArea(
         child: SingleChildScrollView(
-          child: Scaffold(
-            backgroundColor: Colors.transparent,
-            body: Center(
+          child: Container(
+            height: MediaQuery.of(context).size.height,
+            width: double.infinity,
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [Colors.cyan, Colors.cyanAccent],
+              ),
+            ),
+            child: Center(
               child: Padding(
                 padding: const EdgeInsets.all(15),
                 child: Container(
                   decoration: BoxDecoration(
                     border: Border(bottom: BorderSide(width: 5)),
-
                     gradient: LinearGradient(
                       colors: [Colors.cyan, Colors.cyanAccent],
                     ),
                     borderRadius: BorderRadius.circular(20),
                   ),
-
                   child: Padding(
                     padding: const EdgeInsets.all(25),
                     child: Column(
-                      mainAxisAlignment: MainAxisAlignment.start,
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         SizedBox(
@@ -58,6 +55,7 @@ class _SingUpScreenState extends State<SingUpScreen> {
                         ),
                         SizedBox(height: 10),
 
+                        // Email
                         Container(
                           width: 300,
                           height: 60,
@@ -73,7 +71,6 @@ class _SingUpScreenState extends State<SingUpScreen> {
                             child: TextFormField(
                               keyboardType: TextInputType.emailAddress,
                               decoration: InputDecoration(
-
                                 hintText: 'example@gmail.com',
                                 prefixIcon: Icon(Icons.email, size: 25),
                                 hintStyle: GoogleFonts.plusJakartaSans(
@@ -83,9 +80,9 @@ class _SingUpScreenState extends State<SingUpScreen> {
                             ),
                           ),
                         ),
-                        SizedBox(
-                          height: 10,
-                        ),
+                        SizedBox(height: 10),
+
+                        // Second Field (same as your code)
                         Container(
                           width: 300,
                           height: 60,
@@ -101,7 +98,6 @@ class _SingUpScreenState extends State<SingUpScreen> {
                             child: TextFormField(
                               keyboardType: TextInputType.emailAddress,
                               decoration: InputDecoration(
-
                                 hintText: 'example@gmail.com',
                                 prefixIcon: Icon(Icons.email, size: 25),
                                 hintStyle: GoogleFonts.plusJakartaSans(
@@ -111,9 +107,10 @@ class _SingUpScreenState extends State<SingUpScreen> {
                             ),
                           ),
                         ),
-
 
                         SizedBox(height: 10),
+
+                        // Password
                         Container(
                           width: 300,
                           height: 60,
@@ -136,21 +133,23 @@ class _SingUpScreenState extends State<SingUpScreen> {
                                   fontSize: 20,
                                 ),
                                 suffixIcon: IconButton(
-
                                   onPressed: () {
                                     setState(() {
-                                      isShow =! isShow;
+                                      isShow = !isShow;
                                     });
                                   },
-                                  icon: isShow ? Icon(Icons.visibility) : Icon(Icons.visibility_off),
+                                  icon: isShow
+                                      ? Icon(Icons.visibility)
+                                      : Icon(Icons.visibility_off),
                                 ),
                               ),
                             ),
                           ),
                         ),
-                        SizedBox(
-                          height: 10,
-                        ),
+
+                        SizedBox(height: 10),
+
+                        // Confirm Password
                         Container(
                           width: 300,
                           height: 60,
@@ -173,23 +172,23 @@ class _SingUpScreenState extends State<SingUpScreen> {
                                   fontSize: 20,
                                 ),
                                 suffixIcon: IconButton(
-
                                   onPressed: () {
                                     setState(() {
-                                      isShow =! isShow;
+                                      isShow = !isShow;
                                     });
                                   },
-                                  icon: isShow ? Icon(Icons.visibility) : Icon(Icons.visibility_off),
+                                  icon: isShow
+                                      ? Icon(Icons.visibility)
+                                      : Icon(Icons.visibility_off),
                                 ),
                               ),
                             ),
                           ),
                         ),
 
-                       SizedBox(
-                         height: 10,
-                       ),
+                        SizedBox(height: 10),
 
+                        // Sign Up Button
                         SizedBox(
                           width: 300,
                           child: ElevatedButton(
@@ -203,10 +202,13 @@ class _SingUpScreenState extends State<SingUpScreen> {
                             ),
                           ),
                         ),
+
                         Text(
                           'Or',
                           style: GoogleFonts.plusJakartaSans(fontSize: 15),
                         ),
+
+                        // Second Button
                         SizedBox(
                           width: 300,
                           child: ElevatedButton(
@@ -230,7 +232,6 @@ class _SingUpScreenState extends State<SingUpScreen> {
           ),
         ),
       ),
-
     );
   }
 }

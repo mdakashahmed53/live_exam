@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:live_exam/presentation/login_screen.dart';
 import 'package:live_exam/presentation/signUp_screen.dart';
 
 void main() {
@@ -12,15 +13,17 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
 
-      // routes: {
-      //
-      //   '/':(context)=>LogInScreen(),
-      //
-      // },
-      //
-      // initialRoute: '/',
+      routes: {
+
+        '/LogInScreen':(context)=> LogInScreen(),
+        '/SingUpScreen':(context)=> SingUpScreen()
+
+      },
+
+      initialRoute: '/LogInScreen',
+
       title: 'Live Test Exam',
-      home: SingUpScreen(),
+      // home: SingUpScreen(),
 
       debugShowCheckedModeBanner: false,
 
@@ -28,7 +31,7 @@ class MyApp extends StatelessWidget {
         elevatedButtonTheme: ElevatedButtonThemeData(
           style: ElevatedButton.styleFrom(
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadiusGeometry.circular(15)
+              borderRadius: BorderRadius.circular(15)
             ),
             backgroundColor: Colors.grey,
             foregroundColor: Colors.white,
