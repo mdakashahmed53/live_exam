@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:live_exam/login_screen.dart';
+import 'package:live_exam/presentation/signUp_screen.dart';
 
 void main() {
   runApp(MyApp());
@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
       //
       // initialRoute: '/',
       title: 'Live Test Exam',
-      home: LogInScreen(),
+      home: SingUpScreen(),
 
       debugShowCheckedModeBanner: false,
 
