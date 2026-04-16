@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:live_exam/presentation/signUp_screen.dart';
 
@@ -44,21 +45,19 @@ class _LogInScreenState extends State<LogInScreen> {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        SizedBox(
-                          width: 280,
-                          child: Text(
-                            'Sign In',
-                            style: GoogleFonts.sekuya(
-                              fontSize: 28,
-                              fontWeight: FontWeight.w600,
-                            ),
+                        Text(
+                          'Sign In',
+                          style: GoogleFonts.sekuya(
+                            fontSize: 25.sp,
+                            fontWeight: FontWeight.w600,
                           ),
                         ),
-                        SizedBox(height: 10),
+                        SizedBox(height: 10.h),
 
                         // Email
                         Container(
-                          width: 300,
+                          width: 300.w,
+                          height: 60.h,
                           decoration: BoxDecoration(
                             color: Colors.white,
                             borderRadius: BorderRadius.circular(20),
@@ -73,18 +72,19 @@ class _LogInScreenState extends State<LogInScreen> {
                                 hintText: 'example@gmail.com',
                                 prefixIcon: Icon(Icons.email, size: 25),
                                 hintStyle: GoogleFonts.plusJakartaSans(
-                                  fontSize: 20,
+                                  fontSize: 16.sp,
                                 ),
                               ),
                             ),
                           ),
                         ),
 
-                        SizedBox(height: 10),
+                        SizedBox(height: 8.h),
 
                         // Password
                         Container(
-                          width: 300,
+                          width: 300.w,
+                          height: 60.h,
                           decoration: BoxDecoration(
                             color: Colors.white,
                             borderRadius: BorderRadius.circular(20),
@@ -100,7 +100,7 @@ class _LogInScreenState extends State<LogInScreen> {
                                 hintText: '*******',
                                 prefixIcon: Icon(Icons.lock, size: 25),
                                 hintStyle: GoogleFonts.plusJakartaSans(
-                                  fontSize: 20,
+                                  fontSize: 18.sp,
                                 ),
                                 suffixIcon: IconButton(
                                   onPressed: () {
@@ -118,7 +118,7 @@ class _LogInScreenState extends State<LogInScreen> {
                         ),
 
                         SizedBox(
-                          width: 300,
+                          width: 300.w,
                           child: Align(
                             alignment: Alignment.topRight,
                             child: TextButton(
@@ -129,42 +129,41 @@ class _LogInScreenState extends State<LogInScreen> {
                         ),
 
                         SizedBox(
-                          width: 300,
+                          width: 300.w,
+                          height: 40.h,
                           child: ElevatedButton(
                             style: ElevatedButton.styleFrom(
-                              backgroundColor: Colors.blueAccent,
+                              // backgroundColor: Colors.blueAccent,
+                              backgroundColor: Colors.black
                             ),
                             onPressed: () {},
                             child: Text(
                               "Sign In",
-                              style: GoogleFonts.archivoBlack(fontSize: 20),
+                              style: GoogleFonts.archivoBlack(fontSize: 18.sp),
                             ),
                           ),
                         ),
 
                         Text(
                           'Or',
-                          style: GoogleFonts.plusJakartaSans(fontSize: 15),
+                          style: GoogleFonts.plusJakartaSans(fontSize: 12.sp
+                          ),
                         ),
 
                         SizedBox(
-                          width: 300,
+                          width: 300.w,
+                          height: 40,
                           child: ElevatedButton(
                             style: ElevatedButton.styleFrom(
                               backgroundColor: Colors.white,
                               foregroundColor: Colors.black,
                             ),
                             onPressed: () {
-                              Navigator.push(
-                                context,
-                                MaterialPageRoute(
-                                  builder: (context) => SingUpScreen(),
-                                ),
-                              );
+                              Navigator.pushNamed(context, '/SingUpScreen');
                             },
                             child: Text(
                               "Sign Up",
-                              style: GoogleFonts.archivoBlack(fontSize: 20),
+                              style: GoogleFonts.archivoBlack(fontSize: 18.sp),
                             ),
                           ),
                         ),
